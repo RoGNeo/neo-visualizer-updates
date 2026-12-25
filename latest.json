@@ -1,0 +1,21 @@
+{
+  "version": "3.2.2",
+  "codename": "HyperRender 4K60 & Safe Playlist Edition",
+  "channel": "stable",
+  "releaseDate": "2026-12-25",
+  "downloadUrl": "https://github.com/RoGNeo/neo-visualizer-updates/releases/download/v3.2.2/NEO-Visualizer-Studio-Pro-Setup-3.2.2.exe",
+  "sizeBytes": 234311261,
+  "sha256": "21ed12018280b7336c1e78bfb26e6b78b7db640ba560f0f88245a83984cae751",
+  "notesVi": [
+    "Tối ưu xuất video 4K60 / 1080p60 WebCodecs Multi-Worker & FFmpeg GPU/CPU fallback, kiểm định PTS/DTS/khung hình trước khi công bố nguyên tử và bảo vệ tuyệt đối video cũ (EEXIST / EXDEV / EIO) + tự dọn tệp tạm bị khóa",
+    "Tự động thích nghi theo ngân sách RAM/VRAM từng máy (NVIDIA / AMD / Intel / iGPU / CPU fallback) không tự ý hạ độ phân giải, FPS, bitrate hay hiệu ứng người dùng đã chọn, kèm bảo vệ font Việt hóa offline",
+    "Giảm ~28,6% RAM khi nạp Playlist dài (tự giải phóng bộ đệm trùng lặp > 64 MiB), đồng thời kiểm tra và chặn sớm tệp WAV quá lớn trước khi giải mã nếu máy không đủ RAM trống",
+    "An toàn toàn diện thao tác Playlist: đổi thứ tự nhanh nhiều lần, xóa bài/xóa hết, lọc trùng, Mastering, Lưu / Xuất bản sao .neoproject, chuyển dự án trùng ID, Undo / Redo (Ctrl+Z / Ctrl+Y) đồng bộ âm thanh và khóa Xuất khi đang tải"
+  ],
+  "notesEn": [
+    "High-speed 4K60 / 1080p60 WebCodecs Multi-Worker & FFmpeg GPU/CPU fallback with strict pre-publish PTS/DTS/frame QC, atomic output replacement protecting existing videos (EEXIST / EXDEV / EIO), and locked staging file cleanup",
+    "Adaptive hardware memory budgeting across NVIDIA / AMD / Intel / iGPU / CPU fallback without silently downgrading resolution, FPS, bitrate, or visual effects, plus offline font readiness protection",
+    "~28.6% lower RAM on long playlists (automatic >64 MiB duplicate buffer eviction) paired with an early low-RAM pre-check that blocks oversized WAV files safely before decode allocation",
+    "Comprehensive Playlist reload safety across rapid reorders, single/all removal, deduplication, Mastering toggle, Save / .neoproject copy, same-ID project switching, Ctrl+Z/Ctrl+Y audio resync, and in-flight Export gating"
+  ]
+}
